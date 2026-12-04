@@ -72,7 +72,7 @@ section + section {
 }
 
 .header{
-	background-image: url(../images/header_0001.jpg);
+	background-image: url(header_0001.jpg);
 	background-repeat: no-repeat;
 	background-position: right top;
 	background-size: contain;
