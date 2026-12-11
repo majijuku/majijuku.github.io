@@ -209,4 +209,7 @@ $(function() {
 		$('.openclose').not(this).next().slideUp();
 	});
 });
+<<<<<<< HEAD
 
+=======
+>>>>>>> origin/majijuku-patch-1
