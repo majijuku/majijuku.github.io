@@ -1,1 +1,0 @@
-# majijuku.github.io
